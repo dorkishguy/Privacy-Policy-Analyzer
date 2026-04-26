@@ -1,0 +1,30 @@
+# Python bytecode / caches
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Environment / secrets
+.env
+.env.*
+
+# Streamlit
+.streamlit/
+
+# Logs
+logs/
+*.log
+
+# Virtualenv artifacts (this repo is checked out inside a venv-style folder)
+bin/
+include/
+lib/
+lib64/
+share/
+etc/
+pyvenv.cfg
+
+# Local tooling
+.codex
